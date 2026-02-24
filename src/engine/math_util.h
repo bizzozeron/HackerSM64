@@ -619,6 +619,9 @@ ALWAYS_INLINE s32 roundf(f32 in) {
 
 u16 random_u16(void);
 f32 random_float(void);
+// custom by bizz
+f32 clamp(f32 providedValue, f32 lowestDesired, f32 highestDesired);
+//end custom
 s32 random_sign(void);
 
 void mtxf_copy(Mat4 dest, Mat4 src);

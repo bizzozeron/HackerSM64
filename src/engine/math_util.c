@@ -9,6 +9,7 @@
 #include "game/puppyprint.h"
 #include "game/rendering_graph_node.h"
 
+
 #include "config.h"
 #include "config/config_world.h"
 
@@ -655,6 +656,25 @@ static u16 atan2_lookup(f32 y, f32 x) {
         ? 0x0
         : atans(y / x);
 }
+
+//new func for clamp written by Bizz
+
+f32 clamp(f32 providedValue, f32 lowestDesired, f32 highestDesired)
+{
+	if (providedValue > highestDesired)
+	{
+		return highestDesired;
+	}
+	else if (providedValue < lowestDesired)
+	{
+		return lowestDesired;
+	}
+	else
+	{
+		return providedValue;
+	}
+}
+//end of new func
 
 /**
  * Compute the angle from (0, 0) to (x, y) as a s16. Given that terrain is in
